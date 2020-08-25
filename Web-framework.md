@@ -1,1 +1,1 @@
-* Flask
+* Flask vs Django: Winner is Flask -> Django is a full-stack web framework, whereas Flask is a micro and lightweight web framework. The features provided by Django help developers to build large and complex web applications. On the other hand, Flask accelerates development of simple web applications by providing the required functionality
