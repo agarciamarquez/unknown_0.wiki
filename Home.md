@@ -3,6 +3,7 @@
 1. Web. ¿En qué lenguaje se va a desarrollar?
    > Dango / Flask / Go / RUST + WASM
 1. Registros diarios (Log)
+   > Convertidor de formatos -> PANDOC
 1. BBDD en el servidor
 1. Statistics
 
