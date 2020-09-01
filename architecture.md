@@ -1,0 +1,2 @@
+- **Check host ubication**
+- **Verify host via phone number** (_e.g_ : duo mobile) 
