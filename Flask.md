@@ -4,3 +4,5 @@ Dependencias instaladas:
 * **MarkupSafe** -> Seguridad en la renderización de plantillas para evitar ataques de inyección.
 * **ItsDangerous** -> Protege la cookie de sesión de Flask
 * **Click** -> Framework para escribir aplicaciones en linea de comandos
+
+Es necesario reiniciar el servidor cada vez que hacemos cambios???????
